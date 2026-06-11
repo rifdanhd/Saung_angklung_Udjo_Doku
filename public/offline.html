@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1445">
+  <title>Offline - Saung Angklung Udjo</title>
+  <style>
+    :root {
+      --bg: #f4f4f0;
+      --card: #ffffff;
+      --indigo: #1a1445;
+      --gold: #c4a47c;
+      --muted: #6f6a84;
+      --border: #e8e7df;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #ece9df 0%, var(--bg) 45%, #efefea 100%);
+      color: var(--indigo);
+    }
+
+    .wrap {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 18px 48px rgba(26, 20, 69, .11);
+      overflow: hidden;
+    }
+
+    .top {
+      padding: 18px 20px;
+      background: linear-gradient(130deg, rgba(26,20,69,.94) 0%, rgba(34,24,93,.9) 100%);
+      color: #fff;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .brand img {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .title {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.15;
+      font-family: "Libre Baskerville", Georgia, serif;
+      font-weight: 700;
+    }
+
+    .sub {
+      margin-top: 8px;
+      color: rgba(255,255,255,.78);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .body {
+      padding: 18px 20px 20px;
+    }
+
+    .notice {
+      padding: 11px 12px;
+      border-radius: 10px;
+      background: rgba(196, 164, 124, .15);
+      color: #6b5935;
+      font-size: 13px;
+      margin-bottom: 13px;
+      border: 1px solid rgba(196, 164, 124, .32);
+    }
+
+    .list {
+      margin: 0 0 16px;
+      padding: 0 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .action {
+      display: inline-block;
+      text-decoration: none;
+      width: 100%;
+      text-align: center;
+      padding: 12px;
+      background: var(--indigo);
+      color: #fff;
+      border-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: 11px;
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="card">
+      <section class="top">
+        <div class="brand">
+          <img src="/pwa/icon-192.png" alt="SAU">
+          Saung Angklung Udjo
+        </div>
+        <h1 class="title">Kamu sedang offline</h1>
+        <div class="sub">Internet terputus. Beberapa halaman tetap bisa dibuka dari cache.</div>
+      </section>
+      <section class="body">
+        <div class="notice">Tip: buka minimal sekali saat online agar tiket tersimpan offline.</div>
+        <ul class="list">
+          <li>Riwayat pesanan di halaman Dashboard Visitor.</li>
+          <li>Halaman tiket sukses yang pernah dibuka sebelumnya.</li>
+        </ul>
+        <a href="/" class="action">Coba Lagi</a>
+      </section>
+    </article>
+  </div>
+</body>
+</html>

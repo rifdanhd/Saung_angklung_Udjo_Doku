@@ -1,0 +1,32 @@
+{
+  "id": "/?source=pwa",
+  "name": "Saung Angklung Udjo",
+  "short_name": "SAU",
+  "description": "Booking tiket dan lihat e-ticket Saung Angklung Udjo.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f4f0",
+  "theme_color": "#1a1445",
+  "lang": "id-ID",
+  "categories": [
+    "travel",
+    "events",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
